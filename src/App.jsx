@@ -11,22 +11,22 @@ import Contact from './components/Contact'
 const projects = [
   {
     id: 'proj-1',
-    title: 'Movie Recommender System',
+    title: ' Mentoring System',
     desc:
-      'Built a movie recommendation system using Python and Flask. Implemented collaborative filtering to achieve 85% accuracy. Deployed on Heroku with a responsive React frontend.',
-    tech: ['Python', 'Flask', 'React'],
+      ' Developed a mentoring system ,a centralized platform for mentors, mentees to effectively communicate, track progress, and generate insightful reports',
+    tech: [ 'Python', 'Django' , 'HTML', 'CSS', 'Javascript'],
     img: '/assets/project1.png',
     repo: 'https://github.com/yourusername/movie-recommender',
     live: 'https://your-demo-url.herokuapp.com'
   },
   {
     id: 'proj-2',
-    title: 'Task Manager App',
+    title: ' XAI-Based Pneumonia Detection',
     desc: 'Situation: University project. Task: Build CRUD app. Action: Used React + Node. Result: Improved task tracking for 100+ users.',
     tech: ['React', 'Node.js', 'MongoDB'],
     img: '/assets/project2.png',
     repo: 'https://github.com/yourusername/task-manager',
-    live: ''
+    live: 'https://your-demo-url.herokuapp.com'
   },
   {
     id: 'proj-3',
@@ -35,7 +35,7 @@ const projects = [
     tech: ['React', 'Vite', 'Tailwind'],
     img: '/assets/project3.png',
     repo: 'https://github.com/yourusername/portfolio',
-    live: ''
+    live: 'https://your-demo-url.herokuapp.com'
   }
 ]
 
@@ -44,7 +44,7 @@ export default function App(){
     <div className="min-h-screen">
       <header className="sticky top-0 bg-black/30 backdrop-blur z-50">
         <div className="container flex items-center justify-between">
-          <h1 className="text-xl font-semibold">Your Name</h1>
+          <h1 className="text-xl font-semibold">Manish Kumar N K</h1>
           <nav className="space-x-4 text-sm text-[var(--muted)]">
             <a href="#projects" className="hover:text-[var(--accent)]">Projects</a>
             <a href="#skills" className="hover:text-[var(--accent)]">Skills</a>
@@ -89,7 +89,7 @@ export default function App(){
 
       <footer className="border-t border-white/6 py-6">
         <div className="container text-sm text-[var(--muted)] flex items-center justify-between">
-          <div>© {new Date().getFullYear()} Your Name</div>
+          <div>© {new Date().getFullYear()} Manish Kumar N K</div>
           <div>Built with React + Tailwind</div>
         </div>
       </footer>

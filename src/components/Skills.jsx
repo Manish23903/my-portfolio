@@ -1,11 +1,11 @@
 import React from 'react'
 
 const skillGroups = [
-  { name: 'Languages', items: ['Python', 'Java', 'C++'] },
+  { name: 'Languages', items: ['Python', 'C(basic)', 'C++(basic)'] },
   { name: 'Web', items: ['HTML', 'CSS', 'JavaScript', 'React'] },
-  { name: 'Backend', items: ['Node.js', 'Flask', 'Django'] },
-  { name: 'Database', items: ['MySQL', 'MongoDB'] },
-  { name: 'Tools', items: ['Git', 'Docker', 'AWS (basics)'] }
+  { name: 'Backend', items: ['FastAPI', 'Flask', ] },
+  { name: 'Database', items: ['MySQL', 'MongoDB','Oracle'] },
+  { name: 'Tools', items: ['Git/Github', 'AWS (basics)'] }
 ]
 
 export default function Skills(){
